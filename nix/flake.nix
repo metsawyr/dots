@@ -21,9 +21,14 @@
 
 	vscode-server.url = "github:nix-community/nixos-vscode-server";
 
+    # noctalia bundles its own quickshell fork (noctalia-qs), unmaintained
+    # since 2026-07 and uncompilable against Qt 6.12+. Pin it to the nixpkgs
+    # its own lock names (Qt 6.11) instead of following nixpkgs-unstable.
+    nixpkgs-noctalia.url = "github:nixos/nixpkgs/a799d3e3886da994fa307f817a6bc705ae538eeb";
+
     noctalia = {
       url = "github:noctalia-dev/noctalia/legacy-v4";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
+      inputs.nixpkgs.follows = "nixpkgs-noctalia";
     };
   };
 
