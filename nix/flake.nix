@@ -19,11 +19,6 @@
       url = "github:misterio77/nix-colors";
     };
 
-    catppuccin-base16 = {
-      url = "github:catppuccin/base16";
-      flake = false;
-    };
-
 	vscode-server.url = "github:nix-community/nixos-vscode-server";
 
     noctalia = {
